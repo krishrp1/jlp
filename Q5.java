@@ -23,7 +23,7 @@ class Student {
     }
 }
 
-public class Program5 {
+public class Q5 {
     public static void main(String[] args) {
         // Static block runs only once.
         // Instance block, then constructor, run for each of the 3

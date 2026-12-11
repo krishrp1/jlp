@@ -37,7 +37,7 @@ class SignalThread extends Thread {
         }
     }
 }
-public class Program12 {
+public class Q12 {
     public static void main(String[] args) {
         System.out.println("Traffic Light Values:");
         for (TrafficLight t : TrafficLight.values()) {

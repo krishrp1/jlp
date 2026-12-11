@@ -25,7 +25,7 @@ class C extends B {
     }
 }
 
-public class Program7 {
+public class Q7 {
     public static void main(String[] args) {
         new C(7).show();
     }

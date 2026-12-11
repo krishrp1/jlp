@@ -32,7 +32,7 @@ class Complex {
     }
 }
 
-public class Program2 {
+public class Q2 {
     public static void main(String[] args) {
         Complex a = new Complex(1, 2), b = new Complex(3, 4);
         a.add(b).display();

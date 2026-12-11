@@ -25,7 +25,7 @@ class Worker2 implements Runnable {
     }
 }
 
-public class Program9 {
+public class Q9 {
     public static void main(String[] args) throws InterruptedException {
         Counter c = new Counter();
         Thread t1 = new Worker1(c), t2 = new Thread(new Worker2(c));

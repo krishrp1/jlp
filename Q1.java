@@ -34,7 +34,7 @@ class ElectricCar extends Car implements Chargeable {
     }
 }
 
-public class Program1 {
+public class Q1 {
     public static void main(String[] args) {
         Vehicle v = new ElectricCar("Tata");
         v.display();

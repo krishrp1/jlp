@@ -27,7 +27,7 @@ class MyThread extends Thread {
     }
 }
 
-public class Program10 {
+public class Q10 {
     static void states(MyThread[] t) {
         for (MyThread x : t)
             System.out.println(x.getName() + " " + x.getState());

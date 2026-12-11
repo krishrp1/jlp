@@ -27,7 +27,7 @@ class Developer extends Employee {
     }
 }
 
-public class Program3 {
+public class Q3 {
     public static void main(String[] args) {
         Employee[] list = {new Manager(50000), new Developer(40000)};
         for (Employee e : list) e.display();

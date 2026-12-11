@@ -16,7 +16,7 @@ class ServiceException extends Exception {
     }
 }
 
-public class Program8 {
+public class Q8 {
     static void low() {
         int x = 1 / 0;
     }

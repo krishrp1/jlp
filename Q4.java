@@ -11,7 +11,7 @@ class Dog extends Animal {
     }
 }
 
-public class Program4 {
+public class Q4 {
     public static void main(String[] args) {
         Animal a = new Dog();
         System.out.println(a.name);

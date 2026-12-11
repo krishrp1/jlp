@@ -51,7 +51,7 @@ class Consumer extends Thread {
         }
     }
 }
-public class Program11 {
+public class Q11 {
     public static void main(String[] args) throws InterruptedException {
         Buffer b = new Buffer();
         Producer p = new Producer(b);

@@ -1,4 +1,4 @@
-public class Program6 {
+public class Q6 {
     static void show(long a, long b) {
         System.out.println("long version");
     }
