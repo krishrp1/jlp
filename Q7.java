@@ -7,8 +7,6 @@ class A {
     }
 }
 class B extends A {
-    // Without super(x), compile-time error: Java calls super(), but A()
-    // does not exist.
     B(int x) {
         super(x);
         System.out.println("B constructor");

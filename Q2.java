@@ -14,15 +14,14 @@ class Complex {
     Complex add(double r, double i) {
         return new Complex(real + r, imag + i);
     }
-    void swap(Complex a,
-            Complex b) { // objects: changes are seen by caller
+    void swap(Complex a, Complex b) {
         double r = a.real, i = a.imag;
         a.real = b.real;
         a.imag = b.imag;
         b.real = r;
         b.imag = i;
     }
-    void swap(int x, int y) { // primitives: only copies change
+    void swap(int x, int y) {
         int t = x;
         x = y;
         y = t;

@@ -25,13 +25,9 @@ class Student {
 
 public class Q5 {
     public static void main(String[] args) {
-        // Static block runs only once.
-        // Instance block, then constructor, run for each of the 3
-        // objects.
         Student s = new Student();
         new Student();
         new Student();
-        // Overloaded methods are chosen by the arguments passed.
         Student.showInfo(1);
         Student.showInfo("Anu", 20);
         s.print("Java");

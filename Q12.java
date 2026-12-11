@@ -22,7 +22,6 @@ enum TrafficLight {
 class SignalThread extends Thread {
     public void run() {
         TrafficLight light = TrafficLight.RED;
-        // 10 state changes
         for (int i = 0; i <= 10; i++) {
             System.out.println("Signal: " + light);
             if (i < 10) {
